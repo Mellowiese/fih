@@ -1,0 +1,39 @@
+{
+ "rows_raw": 11430,
+ "rows_clean": 11255,
+ "duplicate_urls": 1,
+ "conflicting_label_rows": 0,
+ "constant_cols": [
+  "nb_or",
+  "ratio_nullHyperlinks",
+  "ratio_intRedirection",
+  "ratio_intErrors",
+  "submit_email",
+  "sfh"
+ ],
+ "n_hostnames": 8020,
+ "n_url_features": 55,
+ "n_content_features": 19,
+ "n_external_features": 7,
+ "class_counts": {
+  "Legitimate": 5715,
+  "Phishing": 5540
+ },
+ "train_rows": 8795,
+ "test_rows": 2460,
+ "shared_hostnames": 0,
+ "train_phish_share": 0.4868675383740762,
+ "test_phish_share": 0.5113821138211382,
+ "n_features_used": 54,
+ "best_model": "Gradient Boosting",
+ "test_accuracy": 0.8991869918699187,
+ "test_f1": 0.9027450980392157,
+ "ref_accuracy": 0.9613821138211383,
+ "ref_f1": 0.9618013671089666,
+ "cm": {
+  "legit_ok": 1061,
+  "legit_flagged": 141,
+  "phish_missed": 107,
+  "phish_caught": 1151
+ }
+}

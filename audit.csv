@@ -1,0 +1,8 @@
+,Legitimate,Phishing
+starts with www.,0.668,0.209
+has a path or query,0.616,0.824
+uses https,0.445,0.334
+average host length,15.843,22.716
+host has a digit,0.035,0.219
+host has a hyphen,0.076,0.229
+host has a subdomain,0.277,0.569

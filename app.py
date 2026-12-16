@@ -10,7 +10,7 @@ from model_utils import GROUPS, explain, load_bundle, load_metrics, score, verdi
 from synth import LEGIT_KINDS, PHISH_KINDS, generate
 
 TEAL, RED, AMBER, INK = "#0E7C86", "#C8452D", "#E0A526", "#14202B"
-R = os.path.join(HERE, "results")
+R = HERE
 st.set_page_config(page_title="Phishing URL Detection - Model Report", page_icon="🛡️", layout="wide")
 st.markdown("""<style>
 @import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@500;700&family=Instrument+Sans:wght@400;600&display=swap');

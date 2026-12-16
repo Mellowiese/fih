@@ -1,0 +1,20 @@
+{
+ "n_rows": 11255,
+ "n_features": 47,
+ "cv_accuracy": 0.8879609062638828,
+ "cv_f1": 0.8851447287811677,
+ "cv_f1_std": 0.007440725655442688,
+ "cv_phishing_recall": 0.879984258691336,
+ "test_accuracy": 0.8878048780487805,
+ "test_f1": 0.8909090909090909,
+ "test_precision": 0.8860062893081762,
+ "test_recall": 0.895866454689984,
+ "test_auc": 0.9592448595213594,
+ "test_confusion": {
+  "legit_ok": 1057,
+  "legit_flagged": 145,
+  "phishing_missed": 131,
+  "phishing_caught": 1127
+ },
+ "train_phishing_share": 0.49222567747667706
+}
